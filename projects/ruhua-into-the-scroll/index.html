@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Into the Scroll — Zhangyan Li</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      background-color: #1c1f18;
+      font-family: "Cormorant Garamond", "Noto Serif SC", Georgia, serif;
+    }
+
+    .bg {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+      background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url("img/5775.jpg");
+      background-size: cover;
+      background-position: center;
+    }
+
+    .content {
+      width: 480px;
+      margin-left: calc(42% - 200px);
+      padding: 35vh 0 50vh;
+      color: #efe4cf;
+      text-shadow: 0 1px 6px black, 0 0 2px black;
+      font-size: 19px;
+      line-height: 1.45;
+    }
+
+    .song {
+      margin-bottom: 22px;
+      transform-origin: left center;
+      animation: grow linear both;
+      animation-timeline: view();
+    }
+    .content h1 {
+      font-weight: 600;
+      font-size: 2.3em;
+      letter-spacing: 0.02em;
+    }
+    .content h2 {
+      font-weight: 500;
+      font-style: italic;
+      letter-spacing: 0.04em;
+    }
+    .song h3 {
+      margin: 0 0 4px;
+      font-weight: 600;
+      font-size: 1.25em;
+    }
+    .song p {
+      margin: 0;
+    }
+    @keyframes grow {
+      0%, 38%, 62%, 100% { transform: scale(1); opacity: 0.55; }
+      50% { transform: scale(1.3); opacity: 1; }
+    }
+
+    .num {
+      position: relative;
+      display: inline-block;
+      width: 1.6em;
+      text-align: center;
+      color: #ff5a4a;
+      margin-right: 0.3em;
+    }
+    .num::before {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 1.8em;
+      height: 1.8em;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      background-color: rgba(220, 40, 30, 0.55);
+      filter: blur(8px);
+      z-index: -1;
+    }
+
+    .pin {
+      position: fixed;
+      left: 4vw;
+      top: 6vh;
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      overflow: hidden;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.6);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .pin::before {
+      content: "";
+      position: absolute;
+      inset: -20px;
+      background-image: url("img/5775.jpg");
+      background-size: cover;
+      background-position: center 40%;
+      filter: blur(5px);
+    }
+    .pin::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-color: rgba(236, 220, 150, 0.78);
+    }
+    .pin span {
+      position: relative;
+      z-index: 1;
+      font-size: 21px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      color: #8a1c14;
+      text-shadow: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="bg"></div>
+
+ 
+
+ 
+  <div class="content">
+
+    <p>Zhangyan Li</p>
+    <h1>入画 Into the Scroll</h1>
+    <p>重庆 · 天坑 / Chongqing · Tiankeng</p>
+    <p>Five songs from the bottom of a sinkhole.</p>
+
+    <h2>Tracklist</h2>
+
+    <div class="song">
+      <h3><span class="num">1</span>Kunming Lake 昆明湖</h3>
+      <p>Hou Xian 后弦, 2006</p>
+    </div>
+
+    <div class="song">
+      <h3><span class="num">2</span>Moon over Luzhou 庐州月</h3>
+      <p>Xu Song 许嵩, 2010</p>
+    </div>
+
+    <div class="song">
+      <h3><span class="num">3</span>Rolling Up the Pearl Curtain 卷珠帘</h3>
+      <p>Huo Zun 霍尊, 2014</p>
+    </div>
+
+    <div class="song">
+      <h3><span class="num">4</span>The Beauty's Pass 美人关</h3>
+      <p>Zhang Xiyun 张曦匀, 2022</p>
+    </div>
+
+    <div class="song">
+      <h3><span class="num">5</span>A Vow in Red 红昭愿</h3>
+      <p>Shan Xun 单循, 2017</p>
+    </div>
+
+    <h2>Why these songs</h2>
+    <p>On a trip to Chongqing I visited a tiankeng, a giant sinkhole with cliffs, waterfalls and green rivers. It looked like a Chinese painting. These five songs were stuck in my head the whole day, so they are the soundtrack of that memory. The collage is made of my own photos.</p>
+
+  </div>
+
+  <div class="pin">
+    <span>ZL</span>
+  </div>
+
+</body>
+</html>
