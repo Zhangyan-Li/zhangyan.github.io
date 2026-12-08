@@ -13,10 +13,10 @@ let tile9 = document.querySelector("#tile9");
 let tile10 = document.querySelector("#tile10");
 
 async function playSound(event) {
-  // Start the audio system after the user clicks
+
   await Tone.start();
 
-  // Create the synthesizer after the first click
+  
   if (!synth) {
     synth = new Tone.Synth({
       oscillator: { type: "triangle" },
@@ -25,10 +25,10 @@ async function playSound(event) {
     synth.volume.value = 4;
   }
 
-  // Which tile was clicked
+  
   let tile = event.target;
 
-  // Pick a different note for each tile
+  
   let note;
   if (tile.id === "tile1") {
     note = "C4";
@@ -52,25 +52,25 @@ async function playSound(event) {
     note = "A5";
   }
 
-  // Make a drop under the tile (CSS makes it fall)
+  
   let drop = document.createElement("div");
   drop.classList.add("drop");
   tile.appendChild(drop);
 
-  // 0.6 seconds later the drop hits the water
+  
   setTimeout(function () {
     drop.remove();
     synth.triggerAttackRelease(note, "8n");
     water.classList.add("wave");
   }, 600);
 
-  // after the wave is done, reset the water
+ 
   setTimeout(function () {
     water.classList.remove("wave");
   }, 1400);
 }
 
-// Listen for a click on each tile
+
 tile1.addEventListener("click", playSound);
 tile2.addEventListener("click", playSound);
 tile3.addEventListener("click", playSound);

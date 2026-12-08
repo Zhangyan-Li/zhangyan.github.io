@@ -8,7 +8,7 @@ body {
         font-family: Georgia, serif;
 }
 
-/* the white box */
+
 .stage {
         position: relative;
         width: 800px;
@@ -18,7 +18,7 @@ body {
         box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
 }
 
-/* the row of tiles at the top */
+
 .tiles {
         display: flex;
         justify-content: center;
@@ -67,7 +67,7 @@ body {
         to   { transform: translateY(360px); }
 }
 
-/* the water at the bottom */
+
 .water {
         position: absolute;
         left: 0;
