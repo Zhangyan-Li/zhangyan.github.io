@@ -1,0 +1,64 @@
+body {
+        margin: 0;
+        height: 100vh;
+        overflow: hidden;
+        background-color: #ccc;
+        transition: background-color 1s;
+        font-family: "Cormorant Garamond", Georgia, serif;
+        color: white;
+}
+
+.blobs {
+        position: absolute;
+        inset: 0;
+}
+
+.blob {
+        position: absolute;
+        width: 55vmax;
+        height: 55vmax;
+        border-radius: 50%;
+        filter: blur(90px);
+        transform: translate(-50%, -50%);
+        transition: background-color 1s;
+}
+
+.label {
+        position: absolute;
+        left: 5vw;
+        bottom: 6vh;
+}
+
+.title {
+        font-size: 13px;
+        letter-spacing: 0.35em;
+        text-transform: uppercase;
+        opacity: 0.85;
+        margin-bottom: 10px;
+}
+
+.info {
+        font-size: 20px;
+        letter-spacing: 0.12em;
+}
+
+.key {
+        position: absolute;
+        right: 5vw;
+        bottom: 6vh;
+        font-size: 15px;
+}
+
+.key span {
+        display: inline-block;
+        margin: 0 8px;
+}
+
+.key i {
+        display: block;
+        width: 18px;
+        height: 18px;
+        margin: 0 auto 4px;
+        border-radius: 50%;
+        border: 1px solid rgba(255, 255, 255, 0.8);
+}
